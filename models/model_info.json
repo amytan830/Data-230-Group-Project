@@ -1,0 +1,208 @@
+{
+  "threshold": 0.5744601488113403,
+  "features": [
+    "race",
+    "gender",
+    "admission_type",
+    "discharge_disposition",
+    "admission_source",
+    "time_in_hospital",
+    "payer_code",
+    "medical_specialty",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "max_glu_serum",
+    "A1Cresult",
+    "metformin",
+    "repaglinide",
+    "glimepiride",
+    "glipizide",
+    "glyburide",
+    "pioglitazone",
+    "rosiglitazone",
+    "insulin",
+    "change",
+    "diabetesMed",
+    "diag_1_group",
+    "num_med_changes",
+    "diag_2_group",
+    "diag_3_group",
+    "age_num"
+  ],
+  "categories": {
+    "race": [
+      "AfricanAmerican",
+      "Asian",
+      "Caucasian",
+      "Hispanic",
+      "Other",
+      "Unknown"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "admission_type": [
+      "Elective",
+      "Emergency",
+      "Other",
+      "Unknown",
+      "Urgent"
+    ],
+    "discharge_disposition": [
+      "Discharged to home",
+      "Discharged/transferred to SNF",
+      "Discharged/transferred to another rehab fac including rehab units of a hospital .",
+      "Discharged/transferred to another short term hospital",
+      "Discharged/transferred to another type of inpatient care institution",
+      "Discharged/transferred to home with home health service",
+      "Other",
+      "Unknown"
+    ],
+    "admission_source": [
+      "Clinic Referral",
+      "Emergency Room",
+      "Other",
+      "Physician Referral",
+      "Transfer from a hospital",
+      "Transfer from another health care facility",
+      "Unknown"
+    ],
+    "payer_code": [
+      "BC",
+      "CM",
+      "CP",
+      "HM",
+      "MC",
+      "MD",
+      "Other",
+      "SP",
+      "UN",
+      "Unknown"
+    ],
+    "medical_specialty": [
+      "Cardiology",
+      "Emergency/Trauma",
+      "Family/GeneralPractice",
+      "InternalMedicine",
+      "Nephrology",
+      "Orthopedics",
+      "Orthopedics-Reconstructive",
+      "Other",
+      "Pulmonology",
+      "Radiologist",
+      "Surgery-General",
+      "Unknown"
+    ],
+    "max_glu_serum": [
+      ">200",
+      ">300",
+      "Norm",
+      "Not measured"
+    ],
+    "A1Cresult": [
+      ">7",
+      ">8",
+      "Norm",
+      "Not measured"
+    ],
+    "metformin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "repaglinide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glimepiride": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glipizide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glyburide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "pioglitazone": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "rosiglitazone": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "insulin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "diag_1_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Musculoskeletal",
+      "Neoplasms",
+      "Other",
+      "Respiratory"
+    ],
+    "diag_2_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Musculoskeletal",
+      "Neoplasms",
+      "No diagnosis",
+      "Other",
+      "Respiratory"
+    ],
+    "diag_3_group": [
+      "Circulatory",
+      "Diabetes",
+      "Digestive",
+      "Genitourinary",
+      "Injury",
+      "Musculoskeletal",
+      "Neoplasms",
+      "No diagnosis",
+      "Other",
+      "Respiratory"
+    ]
+  },
+  "best_params": {
+    "subsample": 0.85,
+    "reg_lambda": 1,
+    "n_estimators": 400,
+    "min_child_weight": 25,
+    "max_depth": 5,
+    "learning_rate": 0.02,
+    "colsample_bytree": 1.0
+  },
+  "xgboost_version": "3.4.1"
+}
