@@ -12,3 +12,6 @@ token.txt
 # Tableau temporary / lock files
 .~*
 *.twbr
+
+# Exception: the shared XGBoost model is committed on purpose
+!models/model.pkl
