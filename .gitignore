@@ -9,3 +9,6 @@ token.txt
 .DS_Store
 *.pkl
 *.joblib
+# Tableau temporary / lock files
+.~*
+*.twbr
