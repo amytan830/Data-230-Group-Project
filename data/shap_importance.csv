@@ -1,0 +1,33 @@
+feature,feature_label,mean_abs_shap
+discharge_disposition,Discharge destination,0.27061
+number_inpatient,Inpatient visits (prior year),0.12841
+payer_code,Payer (insurance),0.10705
+diag_1_group,Primary diagnosis,0.10572
+age_num,Age,0.07431
+medical_specialty,Admitting specialty,0.07087
+number_diagnoses,Diagnoses recorded,0.06772
+diag_2_group,Secondary diagnosis,0.061
+time_in_hospital,Length of stay (days),0.06029
+diabetesMed,On diabetes medication,0.05225
+num_lab_procedures,Lab procedures,0.04734
+diag_3_group,Third diagnosis,0.04296
+admission_source,Admission source,0.03969
+num_medications,Medications given,0.03227
+insulin,Insulin,0.02951
+A1Cresult,A1C result,0.02852
+number_emergency,Emergency visits (prior year),0.02317
+metformin,Metformin,0.01661
+num_med_changes,Number of medication changes,0.01559
+race,Race,0.01416
+number_outpatient,Outpatient visits (prior year),0.01386
+admission_type,Admission type,0.01149
+num_procedures,Procedures (non-lab),0.00847
+gender,Gender,0.0083
+max_glu_serum,Max glucose serum,0.00525
+glyburide,Glyburide,0.00457
+glipizide,Glipizide,0.00326
+repaglinide,Repaglinide,0.00286
+glimepiride,Glimepiride,0.00248
+pioglitazone,Pioglitazone,0.00241
+rosiglitazone,Rosiglitazone,0.0011
+change,Medication changed,0.00108
