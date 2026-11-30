@@ -1,7 +1,7 @@
 """
-Diabetes 30-day readmission risk: Streamlit app (DATA 230 final project)
+Diabetes 30-day readmission risk: Streamlit app
 
-Run from the repo folder:   streamlit run app.py
+Run from the repo folder:   streamlit run streamlit_app.py
 
 Uses the XGBoost model from notebooks/xgboost_amy.ipynb (models/model.json) and
 SHAP to explain each prediction (same method as notebooks/shap_melody.ipynb).
