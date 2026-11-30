@@ -1,0 +1,19 @@
+model,metric,value
+Logistic Regression,PR-AUC,0.15859667140921146
+Logistic Regression,ROC-AUC,0.6374236608769055
+Logistic Regression,Precision,0.15337620578778136
+Logistic Regression,Recall,0.3794749403341289
+Logistic Regression,F1,0.21845660636592626
+Logistic Regression,Threshold,0.5561621943200531
+Logistic Regression,Patients flagged (%),22.220634466990568
+Logistic Regression,Readmitted found,477.0
+Logistic Regression,False alarms,2633.0
+XGBoost,PR-AUC,0.17518849208208492
+XGBoost,ROC-AUC,0.6477871029542827
+XGBoost,Precision,0.18078324225865208
+XGBoost,Recall,0.3158313444709626
+XGBoost,F1,0.2299449753837243
+XGBoost,Threshold,0.5744601488113403
+XGBoost,Patients flagged (%),15.69019719919977
+XGBoost,Readmitted found,397.0
+XGBoost,False alarms,1799.0
