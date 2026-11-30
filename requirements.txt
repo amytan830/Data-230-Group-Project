@@ -1,0 +1,7 @@
+streamlit>=1.50
+xgboost==3.4.1
+shap
+pandas
+numpy
+matplotlib
+scikit-learn
